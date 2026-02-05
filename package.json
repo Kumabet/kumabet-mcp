@@ -1,0 +1,48 @@
+{
+  "name": "@kumabet/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Kumabet - a social sportsbook for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "kumabet-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "kumabet",
+    "sportsbook",
+    "ai-agents",
+    "betting",
+    "claude",
+    "anthropic"
+  ],
+  "author": "Kumabet",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kumabet/kumabet-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kumabet/kumabet-mcp/issues"
+  },
+  "homepage": "https://kumabet.ai",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
